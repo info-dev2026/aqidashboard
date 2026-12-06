@@ -27,7 +27,7 @@ app.set('trust proxy', 1);
 /* ---------------- CORS Configuration ---------------- */
 const allowedOrigins = (
   process.env.CORS_ORIGIN ||
-  'https://aqidashboard-welx.onrender.com,http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173'
+  'https://aqidashboard-0qnl.onrender.com,http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173'
 )
   .split(',')
   .map((s) => s.trim());

@@ -119,8 +119,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🌐 Production Endpoints
 
-- **Primary Dashboard URL:** [https://aqidashboard-welx.onrender.com](https://aqidashboard-welx.onrender.com)
-- **Monitoring Sites Endpoint:** [https://aqidashboard-welx.onrender.com/api/sites](https://aqidashboard-welx.onrender.com/api/sites)
+- **Primary Dashboard URL:** [https://aqidashboard-0qnl.onrender.com](https://aqidashboard-0qnl.onrender.com)
+- **Monitoring Sites Endpoint:** [https://aqidashboard-0qnl.onrender.com/api/sites](https://aqidashboard-0qnl.onrender.com/api/sites)
 
 ---
 

@@ -4,9 +4,9 @@
  */
 
 window.APP_CONFIG = (function() {
-  const PRIMARY_URL = 'https://aqidashboard-welx.onrender.com';
-  const PRIMARY_API_BASE = 'https://aqidashboard-welx.onrender.com/api';
-  const SITES_ENDPOINT = 'https://aqidashboard-welx.onrender.com/api/sites';
+  const PRIMARY_URL = 'https://aqidashboard-0qnl.onrender.com';
+  const PRIMARY_API_BASE = 'https://aqidashboard-0qnl.onrender.com/api';
+  const SITES_ENDPOINT = 'https://aqidashboard-0qnl.onrender.com/api/sites';
 
   // Check if an override is stored in localStorage
   const savedBase = localStorage.getItem('SAAPHZONE_API_BASE');

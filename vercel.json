@@ -5,19 +5,19 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://aqidashboard-welx.onrender.com/api/$1"
+      "destination": "https://aqidashboard-0qnl.onrender.com/api/$1"
     },
     {
       "source": "/ingest",
-      "destination": "https://aqidashboard-welx.onrender.com/api/ingest"
+      "destination": "https://aqidashboard-0qnl.onrender.com/api/ingest"
     },
     {
       "source": "/data",
-      "destination": "https://aqidashboard-welx.onrender.com/api/data"
+      "destination": "https://aqidashboard-0qnl.onrender.com/api/data"
     },
     {
       "source": "/telemetry",
-      "destination": "https://aqidashboard-welx.onrender.com/api/telemetry"
+      "destination": "https://aqidashboard-0qnl.onrender.com/api/telemetry"
     },
     {
       "source": "/((?!api|css|js|assets|favicon|.*\\..*).*)",
